@@ -13,7 +13,7 @@ import {
   Tooltip, XAxis, YAxis
 } from 'recharts';
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000/api' : '/api');
 const navigation = [
   { section: 'WORKSPACE', items: [
     { name: 'Dashboard', icon: LayoutDashboard },
